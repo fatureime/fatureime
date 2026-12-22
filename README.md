@@ -142,6 +142,12 @@ docker compose -f docker-compose.dev.yml logs -f frontend
 
 ## Production
 
+### SSH Access
+
+```bash
+ssh root@116.203.179.196
+```
+
 ### Deployment Steps
 
 1. **Set up environment files**:
