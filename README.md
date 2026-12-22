@@ -4,9 +4,9 @@ Multi-repository invoicing application with Symfony backend and React frontend.
 
 ## Technology Stack
 
-- **Backend**: Symfony 8.0.3, PHP 8.4, Composer 2.9.3
-- **Frontend**: React 19.2 with TypeScript (Vite)
-- **Database**: PostgreSQL 18.1
+- **Backend**: Symfony 8.0.3, PHP 8.5, Composer 2.11.4
+- **Frontend**: React 19.3 with TypeScript 7 (Vite 8)
+- **Database**: PostgreSQL 19
 - **Containerization**: Docker & Docker Compose
 
 ## Repository Structure
